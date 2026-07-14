@@ -9,8 +9,11 @@
 - AIセキュリティ
 - LLMの作成方法
 - セキュリティのフレームワーク（例: NISTなど）
+- MCPについての深掘り（Skills・サブエージェントとの3者比較）
+- `daily-memo-template`スキルを`.claude/skills/`に本採用するか、自動/手動どちらの起動にするか決める
 
 ## 消化済み
 
 - 2026-07-07: 量子情報（誤り訂正の基礎、no-cloning定理）→ [2026-07-07/quantum-information.md](./2026-07-07/quantum-information.md)
 - 2026-07-08: 量子情報（PQCとShorのアルゴリズムの繋がり、QFTによる周期抽出、NIST 2024年PQC標準）→ [2026-07-08/summary.md](./2026-07-08/summary.md)
+- 2026-07-14: Claude Code Skills・サブエージェント（仕組み・ベストプラクティス・両者の違い、Skill試作）→ [2026-07-14/summary.md](./2026-07-14/summary.md)
